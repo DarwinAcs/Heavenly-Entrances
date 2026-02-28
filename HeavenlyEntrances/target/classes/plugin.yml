@@ -1,0 +1,21 @@
+name: HeavenlyEntrances
+version: '1.0-SNAPSHOT'
+main: me.darwin.heavenlyEntrances.HeavenlyEntrances
+api-version: '1.21'
+authors: [ Westires ]
+description: Animaciones epicas de entrada y salida estilo galaxia.
+
+commands:
+  heavenlytoggle:
+    description: Activa o desactiva tus efectos de entrada/salida.
+    usage: /<command>
+    aliases: [htoggle]
+    permission: heavenlyentrances.toggle
+
+permissions:
+  heavenlyentrances.use:
+    description: Permite al jugador tener las animaciones.
+    default: op
+  heavenlyentrances.toggle:
+    description: Permite usar el comando toggle.
+    default: true
